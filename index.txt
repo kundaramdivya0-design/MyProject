@@ -1,0 +1,13 @@
+Java Questions and Answers
+
+Q1: What is Java?
+A: Java is a high-level, object-oriented programming language.
+
+Q2: What is JVM?
+A: JVM (Java Virtual Machine) runs Java bytecode.
+
+Q3: What is OOP?
+A: Object Oriented Programming is a concept based on objects and classes.
+
+Q4: What are main OOP principles?
+A: Encapsulation, Inheritance, Polymorphism, Abstraction.
